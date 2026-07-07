@@ -1,18 +1,48 @@
-# Student Portfolio Website
+# 🌐 Student Portfolio Website
 
-## Overview
-A simple responsive portfolio website built using HTML and CSS.
+## 📌 Overview
 
-## Features
-- About Me Section
-- Skills Section
-- Projects Section
+A responsive personal portfolio website built using HTML and CSS to showcase my skills, projects, education, and contact information. The website serves as a professional online portfolio highlighting my journey as an aspiring Data Analyst.
+
+---
+
+## ✨ Features
+
+- Responsive Design
+- About Section
+- Technical Skills
+- Featured Projects
 - Contact Information
-- Responsive Layout
+- Clean and Modern UI
 
-## Technologies Used
+---
+
+## 🛠 Technologies Used
+
 - HTML5
 - CSS3
 
-## Author
-Junuru Joshna
+---
+
+## 📸 Screenshots
+
+- Homepage
+- Skills Section
+- Projects Section
+- Contact Section
+
+---
+
+## 🚀 Future Enhancements
+
+- Dark Mode
+- JavaScript Animations
+- Download Resume Button
+- Project Links
+- Contact Form
+
+---
+
+## 👩‍💻 Author
+
+**Junuru Joshna**
